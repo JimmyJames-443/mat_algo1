@@ -33,3 +33,4 @@
 
 - [2026-01-01] docs: clarify base case conditions
 - [2026-01-01] docs: clarify base case conditions
+- [2026-01-01] docs: update algorithm notes and complexity
