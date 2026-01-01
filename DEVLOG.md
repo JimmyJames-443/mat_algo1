@@ -32,3 +32,4 @@
 - [2026-09-03] fix: correct off-by-one offset calculation
 
 - [2026-01-01] docs: clarify base case conditions
+- [2026-01-01] docs: clarify base case conditions
