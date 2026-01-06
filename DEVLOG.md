@@ -36,3 +36,4 @@
 - [2026-01-01] docs: update algorithm notes and complexity
 - [2026-01-01] refactor: simplify helper loop structure
 - [2026-01-06] feat: refine matrix reduction step
+- [2026-01-06] fix: correct off-by-one offset calculation
