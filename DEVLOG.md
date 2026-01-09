@@ -39,3 +39,4 @@
 - [2026-01-06] fix: correct off-by-one offset calculation
 - [2026-01-06] feat: refine matrix reduction step
 - [2026-01-06] docs: update algorithm notes and complexity
+- [2026-01-09] chore: clean up temporary test cases
