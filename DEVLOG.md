@@ -42,3 +42,4 @@
 - [2026-01-09] chore: clean up temporary test cases
 - [2026-01-12] chore: format source files and comments
 - [2026-01-12] perf: reduce redundant array allocations
+- [2026-01-12] chore: format source files and comments
