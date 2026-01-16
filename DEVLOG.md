@@ -45,3 +45,4 @@
 - [2026-01-12] chore: format source files and comments
 - [2026-01-15] fix: correct off-by-one offset calculation
 - [2026-01-16] fix: handle edge case in index bounds
+- [2026-01-16] test: cover degenerate input dimensions
