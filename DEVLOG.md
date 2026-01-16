@@ -49,3 +49,4 @@
 - [2026-01-16] refactor: extract validation logic into function
 - [2026-01-16] test: add boundary input verification
 - [2026-01-16] refactor: simplify helper loop structure
+- [2026-01-16] perf: reduce redundant array allocations
