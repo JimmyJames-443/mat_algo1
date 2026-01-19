@@ -53,3 +53,4 @@
 - [2026-01-19] docs: update algorithm notes and complexity
 - [2026-01-19] refactor: simplify helper loop structure
 - [2026-01-19] test: add boundary input verification
+- [2026-01-19] fix: correct off-by-one offset calculation
