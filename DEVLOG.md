@@ -61,3 +61,4 @@
 - [2026-01-21] refactor: simplify helper loop structure
 - [2026-01-21] perf: optimize inner iteration pass
 - [2026-01-21] fix: handle edge case in index bounds
+- [2026-01-22] test: cover degenerate input dimensions
