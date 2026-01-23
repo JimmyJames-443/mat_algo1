@@ -65,3 +65,4 @@
 - [2026-01-23] docs: update algorithm notes and complexity
 - [2026-01-23] feat: add intermediate state logging
 - [2026-01-23] docs: clarify base case conditions
+- [2026-01-23] fix: correct off-by-one offset calculation
