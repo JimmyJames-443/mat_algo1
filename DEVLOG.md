@@ -64,3 +64,4 @@
 - [2026-01-22] test: cover degenerate input dimensions
 - [2026-01-23] docs: update algorithm notes and complexity
 - [2026-01-23] feat: add intermediate state logging
+- [2026-01-23] docs: clarify base case conditions
