@@ -67,3 +67,4 @@
 - [2026-01-23] docs: clarify base case conditions
 - [2026-01-23] fix: correct off-by-one offset calculation
 - [2026-01-26] chore: clean up temporary test cases
+- [2026-01-26] chore: format source files and comments
