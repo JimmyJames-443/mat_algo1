@@ -87,3 +87,4 @@
 - [2026-01-26] feat: add intermediate state logging
 - [2026-01-26] fix: handle edge case in index bounds
 - [2026-01-26] docs: clarify base case conditions
+- [2026-01-26] chore: clean up temporary test cases
