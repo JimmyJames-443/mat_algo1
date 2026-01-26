@@ -80,3 +80,4 @@
 - [2026-01-26] chore: format source files and comments
 - [2026-01-26] docs: update algorithm notes and complexity
 - [2026-01-26] feat: add intermediate state logging
+- [2026-01-26] refactor: extract validation logic into function
