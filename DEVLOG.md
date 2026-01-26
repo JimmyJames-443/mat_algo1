@@ -72,3 +72,4 @@
 - [2026-01-26] chore: clean up temporary test cases
 - [2026-01-26] chore: format source files and comments
 - [2026-01-26] refactor: extract validation logic into function
+- [2026-01-26] fix: correct off-by-one offset calculation
