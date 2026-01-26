@@ -77,3 +77,4 @@
 - [2026-01-26] fix: correct off-by-one offset calculation
 - [2026-01-26] perf: optimize inner iteration pass
 - [2026-01-26] chore: clean up temporary test cases
+- [2026-01-26] chore: format source files and comments
