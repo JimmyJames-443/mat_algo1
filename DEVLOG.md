@@ -96,3 +96,4 @@
 - [2026-02-02] fix: correct off-by-one offset calculation
 - [2026-02-02] perf: reduce redundant array allocations
 - [2026-02-04] test: cover degenerate input dimensions
+- [2026-02-04] perf: optimize inner iteration pass
