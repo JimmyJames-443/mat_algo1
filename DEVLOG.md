@@ -98,3 +98,4 @@
 - [2026-02-04] test: cover degenerate input dimensions
 - [2026-02-04] perf: optimize inner iteration pass
 - [2026-02-04] perf: reduce redundant array allocations
+- [2026-02-05] test: cover degenerate input dimensions
