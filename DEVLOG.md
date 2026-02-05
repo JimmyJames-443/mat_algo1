@@ -104,3 +104,4 @@
 - [2026-02-05] fix: resolve sign handling on negative entries
 - [2026-02-05] chore: format source files and comments
 - [2026-02-05] perf: reduce redundant array allocations
+- [2026-02-05] feat: refine matrix reduction step
