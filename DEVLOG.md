@@ -102,3 +102,4 @@
 - [2026-02-05] fix: handle edge case in index bounds
 - [2026-02-05] docs: update algorithm notes and complexity
 - [2026-02-05] fix: resolve sign handling on negative entries
+- [2026-02-05] chore: format source files and comments
