@@ -106,3 +106,4 @@
 - [2026-02-05] perf: reduce redundant array allocations
 - [2026-02-05] feat: refine matrix reduction step
 - [2026-02-05] fix: handle edge case in index bounds
+- [2026-02-05] perf: optimize inner iteration pass
