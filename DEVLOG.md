@@ -107,3 +107,4 @@
 - [2026-02-05] feat: refine matrix reduction step
 - [2026-02-05] fix: handle edge case in index bounds
 - [2026-02-05] perf: optimize inner iteration pass
+- [2026-02-06] test: add boundary input verification
