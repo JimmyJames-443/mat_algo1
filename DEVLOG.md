@@ -109,3 +109,4 @@
 - [2026-02-05] perf: optimize inner iteration pass
 - [2026-02-06] test: add boundary input verification
 - [2026-02-06] test: add boundary input verification
+- [2026-02-06] feat: refine matrix reduction step
