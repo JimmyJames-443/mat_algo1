@@ -119,3 +119,4 @@
 - [2026-02-06] fix: handle edge case in index bounds
 - [2026-02-10] fix: resolve sign handling on negative entries
 - [2026-02-10] refactor: simplify helper loop structure
+- [2026-02-10] fix: correct off-by-one offset calculation
