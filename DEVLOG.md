@@ -117,3 +117,4 @@
 - [2026-02-06] fix: handle edge case in index bounds
 - [2026-02-06] docs: clarify base case conditions
 - [2026-02-06] fix: handle edge case in index bounds
+- [2026-02-10] fix: resolve sign handling on negative entries
