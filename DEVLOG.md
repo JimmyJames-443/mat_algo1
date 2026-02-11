@@ -123,3 +123,4 @@
 - [2026-02-10] refactor: simplify helper loop structure
 - [2026-02-11] test: add boundary input verification
 - [2026-02-11] feat: add intermediate state logging
+- [2026-02-11] docs: clarify base case conditions
