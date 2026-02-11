@@ -121,3 +121,4 @@
 - [2026-02-10] refactor: simplify helper loop structure
 - [2026-02-10] fix: correct off-by-one offset calculation
 - [2026-02-10] refactor: simplify helper loop structure
+- [2026-02-11] test: add boundary input verification
