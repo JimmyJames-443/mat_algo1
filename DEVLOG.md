@@ -128,3 +128,4 @@
 - [2026-02-11] fix: resolve sign handling on negative entries
 - [2026-02-11] docs: clarify base case conditions
 - [2026-02-13] test: cover degenerate input dimensions
+- [2026-02-13] chore: clean up temporary test cases
