@@ -132,3 +132,4 @@
 - [2026-02-13] feat: refine matrix reduction step
 - [2026-02-13] feat: refine matrix reduction step
 - [2026-02-13] perf: reduce redundant array allocations
+- [2026-02-13] docs: update algorithm notes and complexity
