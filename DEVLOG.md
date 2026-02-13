@@ -131,3 +131,4 @@
 - [2026-02-13] chore: clean up temporary test cases
 - [2026-02-13] feat: refine matrix reduction step
 - [2026-02-13] feat: refine matrix reduction step
+- [2026-02-13] perf: reduce redundant array allocations
