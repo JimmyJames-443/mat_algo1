@@ -135,3 +135,4 @@
 - [2026-02-13] docs: update algorithm notes and complexity
 - [2026-02-13] feat: add intermediate state logging
 - [2026-02-13] perf: optimize inner iteration pass
+- [2026-02-16] fix: handle edge case in index bounds
