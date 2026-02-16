@@ -137,3 +137,4 @@
 - [2026-02-13] perf: optimize inner iteration pass
 - [2026-02-16] fix: handle edge case in index bounds
 - [2026-02-16] refactor: simplify helper loop structure
+- [2026-02-16] refactor: simplify helper loop structure
