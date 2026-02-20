@@ -139,3 +139,4 @@
 - [2026-02-16] refactor: simplify helper loop structure
 - [2026-02-16] refactor: simplify helper loop structure
 - [2026-02-16] refactor: extract validation logic into function
+- [2026-02-20] perf: reduce redundant array allocations
