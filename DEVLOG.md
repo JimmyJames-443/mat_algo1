@@ -145,3 +145,4 @@
 - [2026-02-23] refactor: extract validation logic into function
 - [2026-02-23] perf: optimize inner iteration pass
 - [2026-02-23] perf: optimize inner iteration pass
+- [2026-02-23] test: cover degenerate input dimensions
