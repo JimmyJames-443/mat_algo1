@@ -150,3 +150,4 @@
 - [2026-02-23] docs: clarify base case conditions
 - [2026-02-23] refactor: simplify helper loop structure
 - [2026-02-23] fix: correct off-by-one offset calculation
+- [2026-02-23] docs: update algorithm notes and complexity
