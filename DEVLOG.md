@@ -148,3 +148,4 @@
 - [2026-02-23] test: cover degenerate input dimensions
 - [2026-02-23] fix: handle edge case in index bounds
 - [2026-02-23] docs: clarify base case conditions
+- [2026-02-23] refactor: simplify helper loop structure
