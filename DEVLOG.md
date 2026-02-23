@@ -149,3 +149,4 @@
 - [2026-02-23] fix: handle edge case in index bounds
 - [2026-02-23] docs: clarify base case conditions
 - [2026-02-23] refactor: simplify helper loop structure
+- [2026-02-23] fix: correct off-by-one offset calculation
