@@ -146,3 +146,4 @@
 - [2026-02-23] perf: optimize inner iteration pass
 - [2026-02-23] perf: optimize inner iteration pass
 - [2026-02-23] test: cover degenerate input dimensions
+- [2026-02-23] fix: handle edge case in index bounds
