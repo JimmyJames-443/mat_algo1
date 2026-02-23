@@ -152,3 +152,4 @@
 - [2026-02-23] fix: correct off-by-one offset calculation
 - [2026-02-23] docs: update algorithm notes and complexity
 - [2026-02-23] chore: clean up temporary test cases
+- [2026-02-23] perf: reduce redundant array allocations
