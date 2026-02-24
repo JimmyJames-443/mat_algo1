@@ -159,3 +159,4 @@
 - [2026-02-24] perf: reduce redundant array allocations
 - [2026-02-24] perf: reduce redundant array allocations
 - [2026-02-24] feat: refine matrix reduction step
+- [2026-02-24] perf: optimize inner iteration pass
