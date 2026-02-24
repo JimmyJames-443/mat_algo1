@@ -157,3 +157,4 @@
 - [2026-02-24] refactor: simplify helper loop structure
 - [2026-02-24] docs: clarify base case conditions
 - [2026-02-24] perf: reduce redundant array allocations
+- [2026-02-24] perf: reduce redundant array allocations
