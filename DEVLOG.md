@@ -162,3 +162,4 @@
 - [2026-02-24] perf: optimize inner iteration pass
 - [2026-02-24] test: add boundary input verification
 - [2026-02-25] test: add boundary input verification
+- [2026-02-25] refactor: extract validation logic into function
