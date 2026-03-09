@@ -171,3 +171,4 @@
 - [2026-03-09] docs: update algorithm notes and complexity
 - [2026-03-09] feat: refine matrix reduction step
 - [2026-03-09] fix: resolve sign handling on negative entries
+- [2026-03-09] fix: handle edge case in index bounds
