@@ -168,3 +168,4 @@
 - [2026-02-25] refactor: simplify helper loop structure
 - [2026-02-26] test: cover degenerate input dimensions
 - [2026-03-09] chore: clean up temporary test cases
+- [2026-03-09] docs: update algorithm notes and complexity
