@@ -170,3 +170,4 @@
 - [2026-03-09] chore: clean up temporary test cases
 - [2026-03-09] docs: update algorithm notes and complexity
 - [2026-03-09] feat: refine matrix reduction step
+- [2026-03-09] fix: resolve sign handling on negative entries
