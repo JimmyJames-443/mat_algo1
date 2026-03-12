@@ -176,3 +176,4 @@
 - [2026-03-11] fix: handle edge case in index bounds
 - [2026-03-12] test: cover degenerate input dimensions
 - [2026-03-12] perf: optimize inner iteration pass
+- [2026-03-12] test: add boundary input verification
