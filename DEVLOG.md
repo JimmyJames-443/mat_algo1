@@ -174,3 +174,4 @@
 - [2026-03-09] fix: handle edge case in index bounds
 - [2026-03-11] docs: clarify base case conditions
 - [2026-03-11] fix: handle edge case in index bounds
+- [2026-03-12] test: cover degenerate input dimensions
