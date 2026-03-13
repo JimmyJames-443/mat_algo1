@@ -182,3 +182,4 @@
 - [2026-03-13] feat: add intermediate state logging
 - [2026-03-13] fix: correct off-by-one offset calculation
 - [2026-03-13] test: cover degenerate input dimensions
+- [2026-03-13] fix: resolve sign handling on negative entries
