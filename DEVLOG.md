@@ -180,3 +180,4 @@
 - [2026-03-13] chore: format source files and comments
 - [2026-03-13] fix: resolve sign handling on negative entries
 - [2026-03-13] feat: add intermediate state logging
+- [2026-03-13] fix: correct off-by-one offset calculation
