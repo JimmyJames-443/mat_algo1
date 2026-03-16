@@ -187,3 +187,4 @@
 - [2026-03-16] docs: clarify base case conditions
 - [2026-03-16] refactor: extract validation logic into function
 - [2026-03-16] chore: format source files and comments
+- [2026-03-16] perf: optimize inner iteration pass
