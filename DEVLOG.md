@@ -185,3 +185,4 @@
 - [2026-03-13] fix: resolve sign handling on negative entries
 - [2026-03-16] fix: handle edge case in index bounds
 - [2026-03-16] docs: clarify base case conditions
+- [2026-03-16] refactor: extract validation logic into function
