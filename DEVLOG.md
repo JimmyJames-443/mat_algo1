@@ -195,3 +195,4 @@
 - [2026-03-18] refactor: simplify helper loop structure
 - [2026-03-18] perf: reduce redundant array allocations
 - [2026-03-18] docs: update algorithm notes and complexity
+- [2026-03-18] feat: refine matrix reduction step
