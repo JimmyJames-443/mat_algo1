@@ -193,3 +193,4 @@
 - [2026-03-18] refactor: simplify helper loop structure
 - [2026-03-18] fix: resolve sign handling on negative entries
 - [2026-03-18] refactor: simplify helper loop structure
+- [2026-03-18] perf: reduce redundant array allocations
