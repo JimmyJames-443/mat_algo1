@@ -190,3 +190,4 @@
 - [2026-03-16] perf: optimize inner iteration pass
 - [2026-03-18] refactor: extract validation logic into function
 - [2026-03-18] fix: handle edge case in index bounds
+- [2026-03-18] refactor: simplify helper loop structure
