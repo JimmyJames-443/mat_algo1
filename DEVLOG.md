@@ -191,3 +191,4 @@
 - [2026-03-18] refactor: extract validation logic into function
 - [2026-03-18] fix: handle edge case in index bounds
 - [2026-03-18] refactor: simplify helper loop structure
+- [2026-03-18] fix: resolve sign handling on negative entries
