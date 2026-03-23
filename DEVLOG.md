@@ -202,3 +202,4 @@
 - [2026-03-18] feat: add intermediate state logging
 - [2026-03-20] perf: reduce redundant array allocations
 - [2026-03-23] chore: clean up temporary test cases
+- [2026-03-23] perf: optimize inner iteration pass
