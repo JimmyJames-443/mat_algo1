@@ -201,3 +201,4 @@
 - [2026-03-18] fix: resolve sign handling on negative entries
 - [2026-03-18] feat: add intermediate state logging
 - [2026-03-20] perf: reduce redundant array allocations
+- [2026-03-23] chore: clean up temporary test cases
