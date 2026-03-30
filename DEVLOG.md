@@ -204,3 +204,4 @@
 - [2026-03-23] chore: clean up temporary test cases
 - [2026-03-23] perf: optimize inner iteration pass
 - [2026-03-23] perf: reduce redundant array allocations
+- [2026-03-30] docs: clarify base case conditions
