@@ -211,3 +211,4 @@
 - [2026-03-30] fix: resolve sign handling on negative entries
 - [2026-03-30] docs: update algorithm notes and complexity
 - [2026-03-30] test: add boundary input verification
+- [2026-03-30] test: add boundary input verification
