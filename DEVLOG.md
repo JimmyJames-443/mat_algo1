@@ -209,3 +209,4 @@
 - [2026-03-30] docs: clarify base case conditions
 - [2026-03-30] feat: add intermediate state logging
 - [2026-03-30] fix: resolve sign handling on negative entries
+- [2026-03-30] docs: update algorithm notes and complexity
