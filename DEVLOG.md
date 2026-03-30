@@ -207,3 +207,4 @@
 - [2026-03-30] docs: clarify base case conditions
 - [2026-03-30] docs: clarify base case conditions
 - [2026-03-30] docs: clarify base case conditions
+- [2026-03-30] feat: add intermediate state logging
