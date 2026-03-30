@@ -206,3 +206,4 @@
 - [2026-03-23] perf: reduce redundant array allocations
 - [2026-03-30] docs: clarify base case conditions
 - [2026-03-30] docs: clarify base case conditions
+- [2026-03-30] docs: clarify base case conditions
