@@ -225,3 +225,4 @@
 - [2026-04-02] fix: correct off-by-one offset calculation
 - [2026-04-02] refactor: extract validation logic into function
 - [2026-04-02] chore: clean up temporary test cases
+- [2026-04-02] chore: clean up temporary test cases
