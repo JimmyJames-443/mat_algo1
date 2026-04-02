@@ -218,3 +218,4 @@
 - [2026-04-02] perf: reduce redundant array allocations
 - [2026-04-02] test: cover degenerate input dimensions
 - [2026-04-02] docs: clarify base case conditions
+- [2026-04-02] docs: update algorithm notes and complexity
