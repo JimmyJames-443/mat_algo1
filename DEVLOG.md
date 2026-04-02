@@ -222,3 +222,4 @@
 - [2026-04-02] fix: handle edge case in index bounds
 - [2026-04-02] fix: handle edge case in index bounds
 - [2026-04-02] fix: resolve sign handling on negative entries
+- [2026-04-02] fix: correct off-by-one offset calculation
