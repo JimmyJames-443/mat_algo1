@@ -214,3 +214,4 @@
 - [2026-03-30] test: add boundary input verification
 - [2026-03-31] feat: refine matrix reduction step
 - [2026-03-31] feat: refine matrix reduction step
+- [2026-04-02] test: add boundary input verification
