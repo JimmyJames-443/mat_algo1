@@ -227,3 +227,4 @@
 - [2026-04-02] chore: clean up temporary test cases
 - [2026-04-02] chore: clean up temporary test cases
 - [2026-04-06] docs: clarify base case conditions
+- [2026-04-06] refactor: simplify helper loop structure
