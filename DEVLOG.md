@@ -252,3 +252,4 @@
 - [2026-04-07] perf: reduce redundant array allocations
 - [2026-04-07] perf: optimize inner iteration pass
 - [2026-04-07] docs: clarify base case conditions
+- [2026-04-07] docs: update algorithm notes and complexity
