@@ -245,3 +245,4 @@
 - [2026-04-07] fix: handle edge case in index bounds
 - [2026-04-07] feat: refine matrix reduction step
 - [2026-04-07] test: cover degenerate input dimensions
+- [2026-04-07] perf: optimize inner iteration pass
