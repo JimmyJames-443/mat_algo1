@@ -232,3 +232,4 @@
 - [2026-04-07] perf: reduce redundant array allocations
 - [2026-04-07] docs: update algorithm notes and complexity
 - [2026-04-07] test: add boundary input verification
+- [2026-04-07] fix: resolve sign handling on negative entries
