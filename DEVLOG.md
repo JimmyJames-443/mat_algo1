@@ -235,3 +235,4 @@
 - [2026-04-07] fix: resolve sign handling on negative entries
 - [2026-04-07] docs: clarify base case conditions
 - [2026-04-07] test: cover degenerate input dimensions
+- [2026-04-07] feat: refine matrix reduction step
