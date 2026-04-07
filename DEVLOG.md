@@ -234,3 +234,4 @@
 - [2026-04-07] test: add boundary input verification
 - [2026-04-07] fix: resolve sign handling on negative entries
 - [2026-04-07] docs: clarify base case conditions
+- [2026-04-07] test: cover degenerate input dimensions
