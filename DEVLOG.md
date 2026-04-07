@@ -242,3 +242,4 @@
 - [2026-04-07] fix: correct off-by-one offset calculation
 - [2026-04-07] docs: update algorithm notes and complexity
 - [2026-04-07] refactor: extract validation logic into function
+- [2026-04-07] fix: handle edge case in index bounds
