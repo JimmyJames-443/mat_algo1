@@ -230,3 +230,4 @@
 - [2026-04-06] refactor: simplify helper loop structure
 - [2026-04-07] refactor: extract validation logic into function
 - [2026-04-07] perf: reduce redundant array allocations
+- [2026-04-07] docs: update algorithm notes and complexity
