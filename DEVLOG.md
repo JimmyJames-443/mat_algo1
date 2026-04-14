@@ -256,3 +256,4 @@
 - [2026-04-07] refactor: extract validation logic into function
 - [2026-04-07] docs: update algorithm notes and complexity
 - [2026-04-07] feat: add intermediate state logging
+- [2026-04-14] feat: refine matrix reduction step
