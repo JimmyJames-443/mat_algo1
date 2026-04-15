@@ -259,3 +259,4 @@
 - [2026-04-14] feat: refine matrix reduction step
 - [2026-04-14] feat: refine matrix reduction step
 - [2026-04-15] fix: resolve sign handling on negative entries
+- [2026-04-15] perf: reduce redundant array allocations
