@@ -277,3 +277,4 @@
 - [2026-04-15] fix: resolve sign handling on negative entries
 - [2026-04-15] docs: update algorithm notes and complexity
 - [2026-04-15] chore: format source files and comments
+- [2026-04-15] test: cover degenerate input dimensions
