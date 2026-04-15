@@ -275,3 +275,4 @@
 - [2026-04-15] docs: clarify base case conditions
 - [2026-04-15] feat: refine matrix reduction step
 - [2026-04-15] fix: resolve sign handling on negative entries
+- [2026-04-15] docs: update algorithm notes and complexity
