@@ -272,3 +272,4 @@
 - [2026-04-15] docs: update algorithm notes and complexity
 - [2026-04-15] chore: clean up temporary test cases
 - [2026-04-15] chore: format source files and comments
+- [2026-04-15] docs: clarify base case conditions
