@@ -278,3 +278,4 @@
 - [2026-04-15] docs: update algorithm notes and complexity
 - [2026-04-15] chore: format source files and comments
 - [2026-04-15] test: cover degenerate input dimensions
+- [2026-04-16] chore: clean up temporary test cases
