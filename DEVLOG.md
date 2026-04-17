@@ -282,3 +282,4 @@
 - [2026-04-16] refactor: extract validation logic into function
 - [2026-04-16] perf: optimize inner iteration pass
 - [2026-04-16] perf: reduce redundant array allocations
+- [2026-04-17] fix: handle edge case in index bounds
