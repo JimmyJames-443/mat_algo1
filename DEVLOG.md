@@ -297,3 +297,4 @@
 - [2026-04-17] chore: clean up temporary test cases
 - [2026-04-17] fix: handle edge case in index bounds
 - [2026-04-17] docs: update algorithm notes and complexity
+- [2026-04-17] fix: correct off-by-one offset calculation
