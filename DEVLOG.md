@@ -299,3 +299,4 @@
 - [2026-04-17] docs: update algorithm notes and complexity
 - [2026-04-17] fix: correct off-by-one offset calculation
 - [2026-04-17] refactor: extract validation logic into function
+- [2026-04-17] fix: correct off-by-one offset calculation
