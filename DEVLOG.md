@@ -293,3 +293,4 @@
 - [2026-04-17] refactor: extract validation logic into function
 - [2026-04-17] docs: clarify base case conditions
 - [2026-04-17] refactor: simplify helper loop structure
+- [2026-04-17] test: cover degenerate input dimensions
