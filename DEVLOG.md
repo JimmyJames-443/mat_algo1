@@ -304,3 +304,4 @@
 - [2026-04-17] fix: correct off-by-one offset calculation
 - [2026-04-17] test: add boundary input verification
 - [2026-04-17] fix: correct off-by-one offset calculation
+- [2026-04-17] refactor: extract validation logic into function
