@@ -308,3 +308,4 @@
 - [2026-04-17] feat: add intermediate state logging
 - [2026-04-17] test: cover degenerate input dimensions
 - [2026-04-22] feat: refine matrix reduction step
+- [2026-04-22] chore: format source files and comments
