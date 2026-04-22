@@ -309,3 +309,4 @@
 - [2026-04-17] test: cover degenerate input dimensions
 - [2026-04-22] feat: refine matrix reduction step
 - [2026-04-22] chore: format source files and comments
+- [2026-04-22] refactor: simplify helper loop structure
