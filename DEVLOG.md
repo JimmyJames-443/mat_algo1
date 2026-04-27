@@ -320,3 +320,4 @@
 - [2026-04-27] perf: reduce redundant array allocations
 - [2026-04-27] fix: resolve sign handling on negative entries
 - [2026-04-27] feat: refine matrix reduction step
+- [2026-04-27] docs: clarify base case conditions
