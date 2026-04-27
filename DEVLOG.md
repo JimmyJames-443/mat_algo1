@@ -317,3 +317,4 @@
 - [2026-04-27] fix: resolve sign handling on negative entries
 - [2026-04-27] perf: optimize inner iteration pass
 - [2026-04-27] refactor: extract validation logic into function
+- [2026-04-27] perf: reduce redundant array allocations
