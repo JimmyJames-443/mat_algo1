@@ -322,3 +322,4 @@
 - [2026-04-27] feat: refine matrix reduction step
 - [2026-04-27] docs: clarify base case conditions
 - [2026-04-27] fix: correct off-by-one offset calculation
+- [2026-04-27] test: cover degenerate input dimensions
