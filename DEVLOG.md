@@ -312,3 +312,4 @@
 - [2026-04-22] refactor: simplify helper loop structure
 - [2026-04-24] docs: update algorithm notes and complexity
 - [2026-04-27] fix: handle edge case in index bounds
+- [2026-04-27] docs: update algorithm notes and complexity
