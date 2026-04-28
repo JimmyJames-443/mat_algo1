@@ -323,3 +323,4 @@
 - [2026-04-27] docs: clarify base case conditions
 - [2026-04-27] fix: correct off-by-one offset calculation
 - [2026-04-27] test: cover degenerate input dimensions
+- [2026-04-28] docs: update algorithm notes and complexity
