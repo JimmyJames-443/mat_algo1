@@ -326,3 +326,4 @@
 - [2026-04-28] docs: update algorithm notes and complexity
 - [2026-04-28] test: add boundary input verification
 - [2026-04-28] fix: handle edge case in index bounds
+- [2026-04-28] test: cover degenerate input dimensions
