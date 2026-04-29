@@ -332,3 +332,4 @@
 - [2026-04-28] chore: clean up temporary test cases
 - [2026-04-28] fix: resolve sign handling on negative entries
 - [2026-04-29] fix: resolve sign handling on negative entries
+- [2026-04-29] feat: refine matrix reduction step
