@@ -334,3 +334,4 @@
 - [2026-04-29] fix: resolve sign handling on negative entries
 - [2026-04-29] feat: refine matrix reduction step
 - [2026-04-29] test: add boundary input verification
+- [2026-05-01] test: add boundary input verification
