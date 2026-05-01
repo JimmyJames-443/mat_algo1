@@ -337,3 +337,4 @@
 - [2026-05-01] test: add boundary input verification
 - [2026-05-01] fix: correct off-by-one offset calculation
 - [2026-05-01] perf: reduce redundant array allocations
+- [2026-05-01] refactor: simplify helper loop structure
