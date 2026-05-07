@@ -344,3 +344,4 @@
 - [2026-05-06] feat: add intermediate state logging
 - [2026-05-06] test: cover degenerate input dimensions
 - [2026-05-06] chore: format source files and comments
+- [2026-05-07] docs: update algorithm notes and complexity
