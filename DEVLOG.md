@@ -350,3 +350,4 @@
 - [2026-05-07] refactor: extract validation logic into function
 - [2026-05-07] fix: correct off-by-one offset calculation
 - [2026-05-07] test: cover degenerate input dimensions
+- [2026-05-07] perf: reduce redundant array allocations
