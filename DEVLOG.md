@@ -351,3 +351,4 @@
 - [2026-05-07] fix: correct off-by-one offset calculation
 - [2026-05-07] test: cover degenerate input dimensions
 - [2026-05-07] perf: reduce redundant array allocations
+- [2026-05-07] docs: update algorithm notes and complexity
