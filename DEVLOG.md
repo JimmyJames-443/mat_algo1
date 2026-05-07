@@ -347,3 +347,4 @@
 - [2026-05-07] docs: update algorithm notes and complexity
 - [2026-05-07] docs: update algorithm notes and complexity
 - [2026-05-07] perf: optimize inner iteration pass
+- [2026-05-07] refactor: extract validation logic into function
