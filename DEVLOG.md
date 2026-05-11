@@ -5,3 +5,4 @@
 - [2026-05-06] feat: add intermediate state logging
 - [2026-05-11] docs: clarify base case conditions
 - [2026-05-11] fix: resolve sign handling on negative entries
+- [2026-05-11] fix: handle edge case in index bounds
