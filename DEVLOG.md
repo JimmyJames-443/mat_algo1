@@ -356,3 +356,4 @@
 - [2026-05-07] chore: clean up temporary test cases
 - [2026-05-11] perf: reduce redundant array allocations
 - [2026-05-11] refactor: extract validation logic into function
+- [2026-05-11] chore: format source files and comments
