@@ -358,3 +358,4 @@
 - [2026-05-11] refactor: extract validation logic into function
 - [2026-05-11] chore: format source files and comments
 - [2026-05-11] docs: update algorithm notes and complexity
+- [2026-05-11] fix: resolve sign handling on negative entries
