@@ -3,3 +3,4 @@
 - [2026-05-06] docs: update algorithm notes and complexity
 - [2026-05-06] docs: update algorithm notes and complexity
 - [2026-05-06] feat: add intermediate state logging
+- [2026-05-11] docs: clarify base case conditions
