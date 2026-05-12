@@ -360,3 +360,4 @@
 - [2026-05-11] docs: update algorithm notes and complexity
 - [2026-05-11] fix: resolve sign handling on negative entries
 - [2026-05-12] perf: optimize inner iteration pass
+- [2026-05-12] feat: refine matrix reduction step
