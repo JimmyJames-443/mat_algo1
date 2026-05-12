@@ -359,3 +359,4 @@
 - [2026-05-11] chore: format source files and comments
 - [2026-05-11] docs: update algorithm notes and complexity
 - [2026-05-11] fix: resolve sign handling on negative entries
+- [2026-05-12] perf: optimize inner iteration pass
