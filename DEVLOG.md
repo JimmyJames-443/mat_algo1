@@ -363,3 +363,4 @@
 - [2026-05-12] feat: refine matrix reduction step
 - [2026-05-12] refactor: simplify helper loop structure
 - [2026-05-12] perf: reduce redundant array allocations
+- [2026-05-13] test: cover degenerate input dimensions
