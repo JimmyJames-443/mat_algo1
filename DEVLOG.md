@@ -9,3 +9,4 @@
 - [2026-05-11] docs: update algorithm notes and complexity
 - [2026-05-14] chore: format source files and comments
 - [2026-05-14] perf: optimize inner iteration pass
+- [2026-05-14] test: cover degenerate input dimensions
