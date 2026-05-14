@@ -8,3 +8,4 @@
 - [2026-05-11] fix: handle edge case in index bounds
 - [2026-05-11] docs: update algorithm notes and complexity
 - [2026-05-14] chore: format source files and comments
+- [2026-05-14] perf: optimize inner iteration pass
