@@ -368,3 +368,4 @@
 - [2026-05-14] perf: reduce redundant array allocations
 - [2026-05-15] test: cover degenerate input dimensions
 - [2026-05-15] refactor: extract validation logic into function
+- [2026-05-15] feat: refine matrix reduction step
