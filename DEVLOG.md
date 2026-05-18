@@ -370,3 +370,4 @@
 - [2026-05-15] refactor: extract validation logic into function
 - [2026-05-15] feat: refine matrix reduction step
 - [2026-05-15] test: add boundary input verification
+- [2026-05-18] perf: reduce redundant array allocations
