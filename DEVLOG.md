@@ -372,3 +372,4 @@
 - [2026-05-15] test: add boundary input verification
 - [2026-05-18] perf: reduce redundant array allocations
 - [2026-05-18] chore: clean up temporary test cases
+- [2026-05-19] docs: update algorithm notes and complexity
