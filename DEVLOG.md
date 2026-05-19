@@ -375,3 +375,4 @@
 - [2026-05-19] docs: update algorithm notes and complexity
 - [2026-05-19] fix: handle edge case in index bounds
 - [2026-05-19] test: cover degenerate input dimensions
+- [2026-05-19] refactor: simplify helper loop structure
