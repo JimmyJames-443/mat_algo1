@@ -373,3 +373,4 @@
 - [2026-05-18] perf: reduce redundant array allocations
 - [2026-05-18] chore: clean up temporary test cases
 - [2026-05-19] docs: update algorithm notes and complexity
+- [2026-05-19] fix: handle edge case in index bounds
