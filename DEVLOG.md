@@ -377,3 +377,4 @@
 - [2026-05-19] test: cover degenerate input dimensions
 - [2026-05-19] refactor: simplify helper loop structure
 - [2026-05-20] perf: reduce redundant array allocations
+- [2026-05-20] perf: reduce redundant array allocations
