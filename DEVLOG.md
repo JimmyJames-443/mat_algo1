@@ -379,3 +379,4 @@
 - [2026-05-20] perf: reduce redundant array allocations
 - [2026-05-20] perf: reduce redundant array allocations
 - [2026-05-20] perf: reduce redundant array allocations
+- [2026-05-20] test: add boundary input verification
