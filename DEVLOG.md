@@ -383,3 +383,4 @@
 - [2026-05-20] fix: handle edge case in index bounds
 - [2026-05-21] fix: resolve sign handling on negative entries
 - [2026-05-21] chore: format source files and comments
+- [2026-05-21] docs: update algorithm notes and complexity
