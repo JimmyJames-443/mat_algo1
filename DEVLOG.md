@@ -381,3 +381,4 @@
 - [2026-05-20] perf: reduce redundant array allocations
 - [2026-05-20] test: add boundary input verification
 - [2026-05-20] fix: handle edge case in index bounds
+- [2026-05-21] fix: resolve sign handling on negative entries
