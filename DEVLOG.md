@@ -391,3 +391,4 @@
 - [2026-05-22] feat: refine matrix reduction step
 - [2026-05-27] test: cover degenerate input dimensions
 - [2026-05-27] test: cover degenerate input dimensions
+- [2026-05-27] test: add boundary input verification
