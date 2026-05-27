@@ -394,3 +394,4 @@
 - [2026-05-27] test: add boundary input verification
 - [2026-05-27] chore: format source files and comments
 - [2026-05-27] feat: add intermediate state logging
+- [2026-05-27] fix: handle edge case in index bounds
