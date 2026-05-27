@@ -392,3 +392,4 @@
 - [2026-05-27] test: cover degenerate input dimensions
 - [2026-05-27] test: cover degenerate input dimensions
 - [2026-05-27] test: add boundary input verification
+- [2026-05-27] chore: format source files and comments
