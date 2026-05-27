@@ -398,3 +398,4 @@
 - [2026-05-27] perf: reduce redundant array allocations
 - [2026-05-27] chore: clean up temporary test cases
 - [2026-05-27] perf: reduce redundant array allocations
+- [2026-05-27] feat: add intermediate state logging
