@@ -400,3 +400,4 @@
 - [2026-05-27] perf: reduce redundant array allocations
 - [2026-05-27] feat: add intermediate state logging
 - [2026-05-27] test: cover degenerate input dimensions
+- [2026-05-27] feat: refine matrix reduction step
