@@ -395,3 +395,4 @@
 - [2026-05-27] chore: format source files and comments
 - [2026-05-27] feat: add intermediate state logging
 - [2026-05-27] fix: handle edge case in index bounds
+- [2026-05-27] perf: reduce redundant array allocations
