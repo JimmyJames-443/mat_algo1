@@ -18,3 +18,4 @@
 - [2026-05-25] test: add boundary input verification
 - [2026-05-25] test: cover degenerate input dimensions
 - [2026-05-25] test: add boundary input verification
+- [2026-05-28] test: cover degenerate input dimensions
