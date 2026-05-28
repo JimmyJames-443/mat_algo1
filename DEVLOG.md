@@ -402,3 +402,4 @@
 - [2026-05-27] test: cover degenerate input dimensions
 - [2026-05-27] feat: refine matrix reduction step
 - [2026-05-28] refactor: extract validation logic into function
+- [2026-05-28] refactor: simplify helper loop structure
