@@ -407,3 +407,4 @@
 - [2026-05-28] test: add boundary input verification
 - [2026-05-28] perf: optimize inner iteration pass
 - [2026-05-28] fix: handle edge case in index bounds
+- [2026-05-28] docs: update algorithm notes and complexity
