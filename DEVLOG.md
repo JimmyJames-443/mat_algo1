@@ -21,3 +21,4 @@
 - [2026-05-28] test: cover degenerate input dimensions
 - [2026-05-28] feat: add intermediate state logging
 - [2026-05-28] chore: format source files and comments
+- [2026-05-28] refactor: extract validation logic into function
