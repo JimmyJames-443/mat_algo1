@@ -415,3 +415,4 @@
 - [2026-06-01] perf: reduce redundant array allocations
 - [2026-06-01] feat: add intermediate state logging
 - [2026-06-01] fix: handle edge case in index bounds
+- [2026-06-01] chore: clean up temporary test cases
