@@ -421,3 +421,4 @@
 - [2026-06-01] perf: reduce redundant array allocations
 - [2026-06-01] chore: format source files and comments
 - [2026-06-01] fix: handle edge case in index bounds
+- [2026-06-01] docs: clarify base case conditions
