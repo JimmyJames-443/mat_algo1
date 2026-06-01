@@ -412,3 +412,4 @@
 - [2026-05-29] feat: refine matrix reduction step
 - [2026-06-01] test: add boundary input verification
 - [2026-06-01] perf: reduce redundant array allocations
+- [2026-06-01] perf: reduce redundant array allocations
