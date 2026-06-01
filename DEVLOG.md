@@ -419,3 +419,4 @@
 - [2026-06-01] feat: refine matrix reduction step
 - [2026-06-01] docs: clarify base case conditions
 - [2026-06-01] perf: reduce redundant array allocations
+- [2026-06-01] chore: format source files and comments
