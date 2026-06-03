@@ -430,3 +430,4 @@
 - [2026-06-03] fix: correct off-by-one offset calculation
 - [2026-06-03] test: cover degenerate input dimensions
 - [2026-06-03] docs: clarify base case conditions
+- [2026-06-03] fix: resolve sign handling on negative entries
