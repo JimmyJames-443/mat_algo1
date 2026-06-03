@@ -438,3 +438,4 @@
 - [2026-06-03] feat: add intermediate state logging
 - [2026-06-03] fix: handle edge case in index bounds
 - [2026-06-03] test: cover degenerate input dimensions
+- [2026-06-03] fix: resolve sign handling on negative entries
