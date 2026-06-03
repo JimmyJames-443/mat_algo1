@@ -429,3 +429,4 @@
 - [2026-06-03] feat: add intermediate state logging
 - [2026-06-03] fix: correct off-by-one offset calculation
 - [2026-06-03] test: cover degenerate input dimensions
+- [2026-06-03] docs: clarify base case conditions
