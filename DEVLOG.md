@@ -425,3 +425,4 @@
 - [2026-06-03] feat: add intermediate state logging
 - [2026-06-03] refactor: simplify helper loop structure
 - [2026-06-03] fix: resolve sign handling on negative entries
+- [2026-06-03] docs: update algorithm notes and complexity
