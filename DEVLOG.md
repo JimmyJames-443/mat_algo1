@@ -440,3 +440,4 @@
 - [2026-06-03] test: cover degenerate input dimensions
 - [2026-06-03] fix: resolve sign handling on negative entries
 - [2026-06-03] chore: clean up temporary test cases
+- [2026-06-03] fix: correct off-by-one offset calculation
