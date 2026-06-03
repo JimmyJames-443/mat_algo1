@@ -24,3 +24,4 @@
 - [2026-05-28] refactor: extract validation logic into function
 - [2026-06-03] feat: add intermediate state logging
 - [2026-06-03] fix: resolve sign handling on negative entries
+- [2026-06-03] chore: clean up temporary test cases
