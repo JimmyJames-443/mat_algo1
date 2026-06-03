@@ -437,3 +437,4 @@
 - [2026-06-03] perf: optimize inner iteration pass
 - [2026-06-03] feat: add intermediate state logging
 - [2026-06-03] fix: handle edge case in index bounds
+- [2026-06-03] test: cover degenerate input dimensions
