@@ -442,3 +442,4 @@
 - [2026-06-03] chore: clean up temporary test cases
 - [2026-06-03] fix: correct off-by-one offset calculation
 - [2026-06-04] feat: add intermediate state logging
+- [2026-06-04] test: cover degenerate input dimensions
