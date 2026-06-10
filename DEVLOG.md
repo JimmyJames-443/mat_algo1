@@ -444,3 +444,4 @@
 - [2026-06-04] feat: add intermediate state logging
 - [2026-06-04] test: cover degenerate input dimensions
 - [2026-06-04] test: cover degenerate input dimensions
+- [2026-06-10] fix: handle edge case in index bounds
