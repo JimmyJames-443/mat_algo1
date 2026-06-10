@@ -449,3 +449,4 @@
 - [2026-06-10] chore: format source files and comments
 - [2026-06-10] test: add boundary input verification
 - [2026-06-10] feat: add intermediate state logging
+- [2026-06-10] feat: refine matrix reduction step
