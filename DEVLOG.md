@@ -454,3 +454,4 @@
 - [2026-06-10] perf: optimize inner iteration pass
 - [2026-06-10] docs: update algorithm notes and complexity
 - [2026-06-12] refactor: simplify helper loop structure
+- [2026-06-19] refactor: extract validation logic into function
