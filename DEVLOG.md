@@ -455,3 +455,4 @@
 - [2026-06-10] docs: update algorithm notes and complexity
 - [2026-06-12] refactor: simplify helper loop structure
 - [2026-06-19] refactor: extract validation logic into function
+- [2026-06-19] fix: correct off-by-one offset calculation
