@@ -457,3 +457,4 @@
 - [2026-06-19] refactor: extract validation logic into function
 - [2026-06-19] fix: correct off-by-one offset calculation
 - [2026-06-24] feat: add intermediate state logging
+- [2026-06-24] test: add boundary input verification
