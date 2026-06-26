@@ -463,3 +463,4 @@
 - [2026-06-24] chore: format source files and comments
 - [2026-06-25] perf: optimize inner iteration pass
 - [2026-06-25] test: add boundary input verification
+- [2026-06-26] feat: refine matrix reduction step
