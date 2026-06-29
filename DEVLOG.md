@@ -470,3 +470,4 @@
 - [2026-06-29] fix: resolve sign handling on negative entries
 - [2026-06-29] refactor: simplify helper loop structure
 - [2026-06-29] test: add boundary input verification
+- [2026-06-29] refactor: extract validation logic into function
