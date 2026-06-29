@@ -468,3 +468,4 @@
 - [2026-06-26] chore: clean up temporary test cases
 - [2026-06-29] chore: format source files and comments
 - [2026-06-29] fix: resolve sign handling on negative entries
+- [2026-06-29] refactor: simplify helper loop structure
