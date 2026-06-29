@@ -466,3 +466,4 @@
 - [2026-06-26] feat: refine matrix reduction step
 - [2026-06-26] chore: clean up temporary test cases
 - [2026-06-26] chore: clean up temporary test cases
+- [2026-06-29] chore: format source files and comments
