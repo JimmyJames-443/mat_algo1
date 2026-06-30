@@ -480,3 +480,4 @@
 - [2026-06-30] feat: refine matrix reduction step
 - [2026-06-30] test: cover degenerate input dimensions
 - [2026-06-30] chore: format source files and comments
+- [2026-06-30] test: cover degenerate input dimensions
