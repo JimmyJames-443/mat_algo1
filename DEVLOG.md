@@ -473,3 +473,4 @@
 - [2026-06-29] refactor: extract validation logic into function
 - [2026-06-30] chore: clean up temporary test cases
 - [2026-06-30] feat: add intermediate state logging
+- [2026-06-30] docs: update algorithm notes and complexity
