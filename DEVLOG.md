@@ -487,3 +487,4 @@
 - [2026-07-01] fix: resolve sign handling on negative entries
 - [2026-07-01] docs: update algorithm notes and complexity
 - [2026-07-01] fix: handle edge case in index bounds
+- [2026-07-01] feat: refine matrix reduction step
