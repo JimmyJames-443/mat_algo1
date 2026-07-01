@@ -485,3 +485,4 @@
 - [2026-07-01] refactor: simplify helper loop structure
 - [2026-07-01] feat: add intermediate state logging
 - [2026-07-01] fix: resolve sign handling on negative entries
+- [2026-07-01] docs: update algorithm notes and complexity
