@@ -489,3 +489,4 @@
 - [2026-07-01] fix: handle edge case in index bounds
 - [2026-07-01] feat: refine matrix reduction step
 - [2026-07-02] perf: reduce redundant array allocations
+- [2026-07-02] test: cover degenerate input dimensions
