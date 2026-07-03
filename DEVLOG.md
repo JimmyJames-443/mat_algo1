@@ -491,3 +491,4 @@
 - [2026-07-02] perf: reduce redundant array allocations
 - [2026-07-02] test: cover degenerate input dimensions
 - [2026-07-02] docs: update algorithm notes and complexity
+- [2026-07-03] test: add boundary input verification
