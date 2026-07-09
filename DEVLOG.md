@@ -497,3 +497,4 @@
 - [2026-07-07] chore: format source files and comments
 - [2026-07-09] test: cover degenerate input dimensions
 - [2026-07-09] perf: optimize inner iteration pass
+- [2026-07-09] docs: clarify base case conditions
