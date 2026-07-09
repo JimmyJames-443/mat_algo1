@@ -496,3 +496,4 @@
 - [2026-07-07] feat: add intermediate state logging
 - [2026-07-07] chore: format source files and comments
 - [2026-07-09] test: cover degenerate input dimensions
+- [2026-07-09] perf: optimize inner iteration pass
