@@ -495,3 +495,4 @@
 - [2026-07-07] feat: refine matrix reduction step
 - [2026-07-07] feat: add intermediate state logging
 - [2026-07-07] chore: format source files and comments
+- [2026-07-09] test: cover degenerate input dimensions
