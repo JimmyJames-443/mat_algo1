@@ -507,3 +507,4 @@
 - [2026-07-09] fix: resolve sign handling on negative entries
 - [2026-07-09] refactor: simplify helper loop structure
 - [2026-07-09] fix: resolve sign handling on negative entries
+- [2026-07-10] fix: correct off-by-one offset calculation
