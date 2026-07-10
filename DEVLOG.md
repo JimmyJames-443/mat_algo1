@@ -509,3 +509,4 @@
 - [2026-07-09] fix: resolve sign handling on negative entries
 - [2026-07-10] fix: correct off-by-one offset calculation
 - [2026-07-10] feat: add intermediate state logging
+- [2026-07-10] perf: reduce redundant array allocations
