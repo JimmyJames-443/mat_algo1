@@ -510,3 +510,4 @@
 - [2026-07-10] fix: correct off-by-one offset calculation
 - [2026-07-10] feat: add intermediate state logging
 - [2026-07-10] perf: reduce redundant array allocations
+- [2026-07-10] test: cover degenerate input dimensions
