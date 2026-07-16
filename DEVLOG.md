@@ -517,3 +517,4 @@
 - [2026-07-16] fix: resolve sign handling on negative entries
 - [2026-07-16] refactor: simplify helper loop structure
 - [2026-07-16] feat: refine matrix reduction step
+- [2026-07-16] fix: correct off-by-one offset calculation
