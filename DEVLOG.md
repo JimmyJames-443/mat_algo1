@@ -516,3 +516,4 @@
 - [2026-07-10] test: add boundary input verification
 - [2026-07-16] fix: resolve sign handling on negative entries
 - [2026-07-16] refactor: simplify helper loop structure
+- [2026-07-16] feat: refine matrix reduction step
