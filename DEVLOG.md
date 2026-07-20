@@ -521,3 +521,4 @@
 - [2026-07-17] docs: update algorithm notes and complexity
 - [2026-07-17] fix: correct off-by-one offset calculation
 - [2026-07-20] feat: refine matrix reduction step
+- [2026-07-20] perf: reduce redundant array allocations
