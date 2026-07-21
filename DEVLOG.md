@@ -537,3 +537,4 @@
 - [2026-07-21] fix: handle edge case in index bounds
 - [2026-07-21] fix: correct off-by-one offset calculation
 - [2026-07-21] docs: update algorithm notes and complexity
+- [2026-07-21] refactor: simplify helper loop structure
