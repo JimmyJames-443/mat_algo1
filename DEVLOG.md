@@ -530,3 +530,4 @@
 - [2026-07-20] perf: optimize inner iteration pass
 - [2026-07-21] perf: reduce redundant array allocations
 - [2026-07-21] test: cover degenerate input dimensions
+- [2026-07-21] perf: reduce redundant array allocations
