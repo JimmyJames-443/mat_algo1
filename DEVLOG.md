@@ -532,3 +532,4 @@
 - [2026-07-21] test: cover degenerate input dimensions
 - [2026-07-21] perf: reduce redundant array allocations
 - [2026-07-21] fix: handle edge case in index bounds
+- [2026-07-21] fix: resolve sign handling on negative entries
