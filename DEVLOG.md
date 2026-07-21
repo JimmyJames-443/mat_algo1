@@ -528,3 +528,4 @@
 - [2026-07-20] perf: optimize inner iteration pass
 - [2026-07-20] refactor: extract validation logic into function
 - [2026-07-20] perf: optimize inner iteration pass
+- [2026-07-21] perf: reduce redundant array allocations
