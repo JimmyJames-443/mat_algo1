@@ -541,3 +541,4 @@
 - [2026-07-21] test: add boundary input verification
 - [2026-07-21] test: add boundary input verification
 - [2026-07-21] refactor: extract validation logic into function
+- [2026-07-21] feat: refine matrix reduction step
