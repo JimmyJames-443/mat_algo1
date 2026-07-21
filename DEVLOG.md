@@ -535,3 +535,4 @@
 - [2026-07-21] fix: resolve sign handling on negative entries
 - [2026-07-21] refactor: extract validation logic into function
 - [2026-07-21] fix: handle edge case in index bounds
+- [2026-07-21] fix: correct off-by-one offset calculation
