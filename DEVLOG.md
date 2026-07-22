@@ -547,3 +547,4 @@
 - [2026-07-21] test: add boundary input verification
 - [2026-07-21] chore: clean up temporary test cases
 - [2026-07-21] fix: resolve sign handling on negative entries
+- [2026-07-22] fix: handle edge case in index bounds
