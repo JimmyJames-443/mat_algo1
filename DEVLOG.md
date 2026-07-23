@@ -553,3 +553,4 @@
 - [2026-07-22] test: cover degenerate input dimensions
 - [2026-07-22] fix: resolve sign handling on negative entries
 - [2026-07-23] feat: refine matrix reduction step
+- [2026-07-23] fix: handle edge case in index bounds
