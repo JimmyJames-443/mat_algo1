@@ -559,3 +559,4 @@
 - [2026-07-23] test: add boundary input verification
 - [2026-07-23] perf: reduce redundant array allocations
 - [2026-07-23] fix: resolve sign handling on negative entries
+- [2026-07-23] fix: resolve sign handling on negative entries
