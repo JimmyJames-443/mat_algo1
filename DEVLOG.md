@@ -562,3 +562,4 @@
 - [2026-07-23] fix: resolve sign handling on negative entries
 - [2026-07-24] refactor: extract validation logic into function
 - [2026-07-24] feat: refine matrix reduction step
+- [2026-07-24] chore: clean up temporary test cases
