@@ -568,3 +568,4 @@
 - [2026-07-24] fix: resolve sign handling on negative entries
 - [2026-07-24] fix: resolve sign handling on negative entries
 - [2026-07-24] chore: format source files and comments
+- [2026-07-24] feat: refine matrix reduction step
