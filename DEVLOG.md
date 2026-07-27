@@ -573,3 +573,4 @@
 - [2026-07-24] chore: format source files and comments
 - [2026-07-27] docs: update algorithm notes and complexity
 - [2026-07-27] perf: reduce redundant array allocations
+- [2026-07-27] test: cover degenerate input dimensions
