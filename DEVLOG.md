@@ -575,3 +575,4 @@
 - [2026-07-27] perf: reduce redundant array allocations
 - [2026-07-27] test: cover degenerate input dimensions
 - [2026-07-29] test: add boundary input verification
+- [2026-07-29] perf: reduce redundant array allocations
