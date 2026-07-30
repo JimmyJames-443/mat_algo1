@@ -587,3 +587,4 @@
 - [2026-07-30] refactor: extract validation logic into function
 - [2026-07-30] fix: correct off-by-one offset calculation
 - [2026-07-30] test: cover degenerate input dimensions
+- [2026-07-30] refactor: extract validation logic into function
