@@ -579,3 +579,4 @@
 - [2026-07-29] docs: clarify base case conditions
 - [2026-07-30] docs: clarify base case conditions
 - [2026-07-30] perf: optimize inner iteration pass
+- [2026-07-30] docs: update algorithm notes and complexity
