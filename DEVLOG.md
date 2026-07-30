@@ -582,3 +582,4 @@
 - [2026-07-30] docs: update algorithm notes and complexity
 - [2026-07-30] fix: correct off-by-one offset calculation
 - [2026-07-30] fix: correct off-by-one offset calculation
+- [2026-07-30] refactor: simplify helper loop structure
