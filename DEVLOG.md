@@ -584,3 +584,4 @@
 - [2026-07-30] fix: correct off-by-one offset calculation
 - [2026-07-30] refactor: simplify helper loop structure
 - [2026-07-30] refactor: simplify helper loop structure
+- [2026-07-30] refactor: extract validation logic into function
