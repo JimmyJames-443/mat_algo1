@@ -593,3 +593,4 @@
 - [2026-07-30] test: cover degenerate input dimensions
 - [2026-07-31] feat: refine matrix reduction step
 - [2026-07-31] test: cover degenerate input dimensions
+- [2026-07-31] chore: clean up temporary test cases
