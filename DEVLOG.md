@@ -592,3 +592,4 @@
 - [2026-07-30] refactor: simplify helper loop structure
 - [2026-07-30] test: cover degenerate input dimensions
 - [2026-07-31] feat: refine matrix reduction step
+- [2026-07-31] test: cover degenerate input dimensions
