@@ -617,3 +617,4 @@
 - [2026-08-05] docs: update algorithm notes and complexity
 - [2026-08-05] docs: update algorithm notes and complexity
 - [2026-08-05] feat: add intermediate state logging
+- [2026-08-05] docs: clarify base case conditions
