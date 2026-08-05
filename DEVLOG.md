@@ -605,3 +605,4 @@
 - [2026-08-05] feat: refine matrix reduction step
 - [2026-08-05] chore: clean up temporary test cases
 - [2026-08-05] chore: clean up temporary test cases
+- [2026-08-05] chore: format source files and comments
