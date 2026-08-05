@@ -600,3 +600,4 @@
 - [2026-08-05] test: add boundary input verification
 - [2026-08-05] test: add boundary input verification
 - [2026-08-05] feat: add intermediate state logging
+- [2026-08-05] fix: handle edge case in index bounds
