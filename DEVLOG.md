@@ -602,3 +602,4 @@
 - [2026-08-05] feat: add intermediate state logging
 - [2026-08-05] fix: handle edge case in index bounds
 - [2026-08-05] feat: add intermediate state logging
+- [2026-08-05] feat: refine matrix reduction step
