@@ -620,3 +620,4 @@
 - [2026-08-05] docs: clarify base case conditions
 - [2026-08-05] chore: format source files and comments
 - [2026-08-05] fix: resolve sign handling on negative entries
+- [2026-08-05] docs: clarify base case conditions
