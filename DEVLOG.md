@@ -595,3 +595,4 @@
 - [2026-07-31] test: cover degenerate input dimensions
 - [2026-07-31] chore: clean up temporary test cases
 - [2026-08-03] docs: update algorithm notes and complexity
+- [2026-08-05] chore: format source files and comments
