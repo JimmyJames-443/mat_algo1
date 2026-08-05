@@ -597,3 +597,4 @@
 - [2026-08-03] docs: update algorithm notes and complexity
 - [2026-08-05] chore: format source files and comments
 - [2026-08-05] refactor: extract validation logic into function
+- [2026-08-05] test: add boundary input verification
