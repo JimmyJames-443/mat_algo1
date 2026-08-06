@@ -623,3 +623,4 @@
 - [2026-08-05] docs: clarify base case conditions
 - [2026-08-05] fix: resolve sign handling on negative entries
 - [2026-08-05] perf: reduce redundant array allocations
+- [2026-08-06] docs: update algorithm notes and complexity
