@@ -627,3 +627,4 @@
 - [2026-08-06] chore: clean up temporary test cases
 - [2026-08-10] refactor: extract validation logic into function
 - [2026-08-10] docs: update algorithm notes and complexity
+- [2026-08-10] fix: resolve sign handling on negative entries
