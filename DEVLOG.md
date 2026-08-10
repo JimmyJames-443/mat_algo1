@@ -625,3 +625,4 @@
 - [2026-08-05] perf: reduce redundant array allocations
 - [2026-08-06] docs: update algorithm notes and complexity
 - [2026-08-06] chore: clean up temporary test cases
+- [2026-08-10] refactor: extract validation logic into function
