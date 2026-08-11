@@ -630,3 +630,4 @@
 - [2026-08-10] fix: resolve sign handling on negative entries
 - [2026-08-10] chore: format source files and comments
 - [2026-08-11] chore: format source files and comments
+- [2026-08-11] fix: resolve sign handling on negative entries
