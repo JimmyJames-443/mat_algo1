@@ -632,3 +632,4 @@
 - [2026-08-11] chore: format source files and comments
 - [2026-08-11] fix: resolve sign handling on negative entries
 - [2026-08-11] fix: handle edge case in index bounds
+- [2026-08-13] feat: add intermediate state logging
