@@ -636,3 +636,4 @@
 - [2026-08-13] feat: add intermediate state logging
 - [2026-08-13] perf: reduce redundant array allocations
 - [2026-08-14] perf: reduce redundant array allocations
+- [2026-08-14] refactor: simplify helper loop structure
