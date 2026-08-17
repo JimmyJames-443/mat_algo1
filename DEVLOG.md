@@ -641,3 +641,4 @@
 - [2026-08-14] docs: update algorithm notes and complexity
 - [2026-08-17] fix: handle edge case in index bounds
 - [2026-08-17] perf: optimize inner iteration pass
+- [2026-08-17] chore: clean up temporary test cases
