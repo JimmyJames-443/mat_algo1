@@ -647,3 +647,4 @@
 - [2026-08-20] chore: clean up temporary test cases
 - [2026-08-24] docs: clarify base case conditions
 - [2026-08-24] refactor: extract validation logic into function
+- [2026-08-24] fix: correct off-by-one offset calculation
