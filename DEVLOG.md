@@ -645,3 +645,4 @@
 - [2026-08-20] chore: clean up temporary test cases
 - [2026-08-20] fix: resolve sign handling on negative entries
 - [2026-08-20] chore: clean up temporary test cases
+- [2026-08-24] docs: clarify base case conditions
