@@ -654,3 +654,4 @@
 - [2026-08-27] perf: optimize inner iteration pass
 - [2026-08-27] chore: clean up temporary test cases
 - [2026-08-27] fix: resolve sign handling on negative entries
+- [2026-08-27] test: add boundary input verification
