@@ -656,3 +656,4 @@
 - [2026-08-27] fix: resolve sign handling on negative entries
 - [2026-08-27] test: add boundary input verification
 - [2026-08-27] docs: clarify base case conditions
+- [2026-08-27] fix: correct off-by-one offset calculation
