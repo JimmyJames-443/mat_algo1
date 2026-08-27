@@ -653,3 +653,4 @@
 - [2026-08-27] docs: update algorithm notes and complexity
 - [2026-08-27] perf: optimize inner iteration pass
 - [2026-08-27] chore: clean up temporary test cases
+- [2026-08-27] fix: resolve sign handling on negative entries
