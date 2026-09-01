@@ -661,3 +661,4 @@
 - [2026-08-27] test: add boundary input verification
 - [2026-08-27] perf: optimize inner iteration pass
 - [2026-09-01] perf: optimize inner iteration pass
+- [2026-09-01] fix: resolve sign handling on negative entries
