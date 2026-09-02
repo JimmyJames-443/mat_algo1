@@ -662,3 +662,4 @@
 - [2026-08-27] perf: optimize inner iteration pass
 - [2026-09-01] perf: optimize inner iteration pass
 - [2026-09-01] fix: resolve sign handling on negative entries
+- [2026-09-02] refactor: simplify helper loop structure
