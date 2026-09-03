@@ -29,3 +29,4 @@
 - [2026-07-11] feat: refine matrix reduction step
 - [2026-08-05] fix: correct off-by-one offset calculation
 - [2026-08-13] refactor: extract validation logic into function
+- [2026-09-03] fix: correct off-by-one offset calculation
