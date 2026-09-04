@@ -664,3 +664,4 @@
 - [2026-09-01] fix: resolve sign handling on negative entries
 - [2026-09-02] refactor: simplify helper loop structure
 - [2026-09-02] perf: reduce redundant array allocations
+- [2026-09-04] perf: optimize inner iteration pass
