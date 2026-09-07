@@ -666,3 +666,4 @@
 - [2026-09-02] perf: reduce redundant array allocations
 - [2026-09-04] perf: optimize inner iteration pass
 - [2026-09-07] chore: format source files and comments
+- [2026-09-07] feat: refine matrix reduction step
