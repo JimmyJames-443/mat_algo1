@@ -665,3 +665,4 @@
 - [2026-09-02] refactor: simplify helper loop structure
 - [2026-09-02] perf: reduce redundant array allocations
 - [2026-09-04] perf: optimize inner iteration pass
+- [2026-09-07] chore: format source files and comments
