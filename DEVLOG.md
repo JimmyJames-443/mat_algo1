@@ -667,3 +667,4 @@
 - [2026-09-04] perf: optimize inner iteration pass
 - [2026-09-07] chore: format source files and comments
 - [2026-09-07] feat: refine matrix reduction step
+- [2026-09-10] fix: correct off-by-one offset calculation
