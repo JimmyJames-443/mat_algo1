@@ -671,3 +671,4 @@
 - [2026-09-10] fix: resolve sign handling on negative entries
 - [2026-09-10] feat: refine matrix reduction step
 - [2026-09-10] test: cover degenerate input dimensions
+- [2026-09-10] chore: clean up temporary test cases
