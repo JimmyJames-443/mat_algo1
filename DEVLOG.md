@@ -673,3 +673,4 @@
 - [2026-09-10] test: cover degenerate input dimensions
 - [2026-09-10] chore: clean up temporary test cases
 - [2026-09-14] refactor: simplify helper loop structure
+- [2026-09-14] feat: refine matrix reduction step
