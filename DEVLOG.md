@@ -702,3 +702,4 @@
 - [2026-09-22] fix: correct off-by-one offset calculation
 - [2026-09-22] refactor: simplify helper loop structure
 - [2026-09-22] feat: refine matrix reduction step
+- [2026-09-22] test: cover degenerate input dimensions
