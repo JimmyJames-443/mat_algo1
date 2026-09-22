@@ -695,3 +695,4 @@
 - [2026-09-22] fix: correct off-by-one offset calculation
 - [2026-09-22] fix: correct off-by-one offset calculation
 - [2026-09-22] feat: add intermediate state logging
+- [2026-09-22] chore: format source files and comments
