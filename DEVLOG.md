@@ -682,3 +682,4 @@
 - [2026-09-22] fix: correct off-by-one offset calculation
 - [2026-09-22] test: add boundary input verification
 - [2026-09-22] feat: refine matrix reduction step
+- [2026-09-22] perf: reduce redundant array allocations
