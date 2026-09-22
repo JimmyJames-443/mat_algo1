@@ -689,3 +689,4 @@
 - [2026-09-22] feat: add intermediate state logging
 - [2026-09-22] perf: reduce redundant array allocations
 - [2026-09-22] fix: handle edge case in index bounds
+- [2026-09-22] perf: optimize inner iteration pass
