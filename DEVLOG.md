@@ -698,3 +698,4 @@
 - [2026-09-22] chore: format source files and comments
 - [2026-09-22] fix: correct off-by-one offset calculation
 - [2026-09-22] docs: clarify base case conditions
+- [2026-09-22] chore: clean up temporary test cases
