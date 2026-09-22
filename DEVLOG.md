@@ -679,3 +679,4 @@
 - [2026-09-14] perf: optimize inner iteration pass
 - [2026-09-16] feat: add intermediate state logging
 - [2026-09-17] chore: format source files and comments
+- [2026-09-22] fix: correct off-by-one offset calculation
