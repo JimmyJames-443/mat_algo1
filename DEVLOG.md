@@ -691,3 +691,4 @@
 - [2026-09-22] fix: handle edge case in index bounds
 - [2026-09-22] perf: optimize inner iteration pass
 - [2026-09-22] refactor: extract validation logic into function
+- [2026-09-22] docs: clarify base case conditions
