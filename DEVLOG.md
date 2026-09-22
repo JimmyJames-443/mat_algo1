@@ -693,3 +693,4 @@
 - [2026-09-22] refactor: extract validation logic into function
 - [2026-09-22] docs: clarify base case conditions
 - [2026-09-22] fix: correct off-by-one offset calculation
+- [2026-09-22] fix: correct off-by-one offset calculation
