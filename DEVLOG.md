@@ -686,3 +686,4 @@
 - [2026-09-22] perf: reduce redundant array allocations
 - [2026-09-22] test: cover degenerate input dimensions
 - [2026-09-22] docs: clarify base case conditions
+- [2026-09-22] feat: add intermediate state logging
