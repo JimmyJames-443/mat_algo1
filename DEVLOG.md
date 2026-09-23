@@ -709,3 +709,4 @@
 - [2026-09-23] feat: add intermediate state logging
 - [2026-09-23] fix: correct off-by-one offset calculation
 - [2026-09-23] fix: correct off-by-one offset calculation
+- [2026-09-23] test: cover degenerate input dimensions
