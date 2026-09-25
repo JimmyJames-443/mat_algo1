@@ -712,3 +712,4 @@
 - [2026-09-23] test: cover degenerate input dimensions
 - [2026-09-24] chore: clean up temporary test cases
 - [2026-09-24] fix: resolve sign handling on negative entries
+- [2026-09-25] feat: refine matrix reduction step
