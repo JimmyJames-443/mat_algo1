@@ -714,3 +714,4 @@
 - [2026-09-24] fix: resolve sign handling on negative entries
 - [2026-09-25] feat: refine matrix reduction step
 - [2026-09-25] refactor: simplify helper loop structure
+- [2026-09-25] fix: handle edge case in index bounds
