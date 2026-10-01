@@ -717,3 +717,4 @@
 - [2026-09-25] fix: handle edge case in index bounds
 - [2026-09-25] perf: reduce redundant array allocations
 - [2026-09-25] refactor: simplify helper loop structure
+- [2026-10-01] docs: clarify base case conditions
