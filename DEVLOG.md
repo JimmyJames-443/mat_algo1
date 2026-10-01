@@ -718,3 +718,4 @@
 - [2026-09-25] perf: reduce redundant array allocations
 - [2026-09-25] refactor: simplify helper loop structure
 - [2026-10-01] docs: clarify base case conditions
+- [2026-10-01] feat: add intermediate state logging
