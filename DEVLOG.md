@@ -727,3 +727,4 @@
 - [2026-10-05] perf: reduce redundant array allocations
 - [2026-10-05] refactor: simplify helper loop structure
 - [2026-10-05] fix: resolve sign handling on negative entries
+- [2026-10-05] test: cover degenerate input dimensions
