@@ -724,3 +724,4 @@
 - [2026-10-05] refactor: simplify helper loop structure
 - [2026-10-05] fix: correct off-by-one offset calculation
 - [2026-10-05] perf: optimize inner iteration pass
+- [2026-10-05] perf: reduce redundant array allocations
