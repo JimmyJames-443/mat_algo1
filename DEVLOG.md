@@ -726,3 +726,4 @@
 - [2026-10-05] perf: optimize inner iteration pass
 - [2026-10-05] perf: reduce redundant array allocations
 - [2026-10-05] refactor: simplify helper loop structure
+- [2026-10-05] fix: resolve sign handling on negative entries
