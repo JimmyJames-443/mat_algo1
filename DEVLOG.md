@@ -720,3 +720,4 @@
 - [2026-10-01] docs: clarify base case conditions
 - [2026-10-01] feat: add intermediate state logging
 - [2026-10-02] feat: refine matrix reduction step
+- [2026-10-05] fix: handle edge case in index bounds
