@@ -733,3 +733,4 @@
 - [2026-10-06] perf: reduce redundant array allocations
 - [2026-10-06] fix: correct off-by-one offset calculation
 - [2026-10-06] fix: correct off-by-one offset calculation
+- [2026-10-06] fix: resolve sign handling on negative entries
