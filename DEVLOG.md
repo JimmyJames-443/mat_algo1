@@ -734,3 +734,4 @@
 - [2026-10-06] fix: correct off-by-one offset calculation
 - [2026-10-06] fix: correct off-by-one offset calculation
 - [2026-10-06] fix: resolve sign handling on negative entries
+- [2026-10-06] chore: format source files and comments
