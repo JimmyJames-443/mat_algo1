@@ -736,3 +736,4 @@
 - [2026-10-06] fix: resolve sign handling on negative entries
 - [2026-10-06] chore: format source files and comments
 - [2026-10-06] perf: reduce redundant array allocations
+- [2026-10-06] docs: update algorithm notes and complexity
