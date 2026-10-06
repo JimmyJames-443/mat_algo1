@@ -728,3 +728,4 @@
 - [2026-10-05] refactor: simplify helper loop structure
 - [2026-10-05] fix: resolve sign handling on negative entries
 - [2026-10-05] test: cover degenerate input dimensions
+- [2026-10-06] docs: clarify base case conditions
