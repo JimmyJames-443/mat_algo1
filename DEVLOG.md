@@ -737,3 +737,4 @@
 - [2026-10-06] chore: format source files and comments
 - [2026-10-06] perf: reduce redundant array allocations
 - [2026-10-06] docs: update algorithm notes and complexity
+- [2026-10-08] feat: add intermediate state logging
