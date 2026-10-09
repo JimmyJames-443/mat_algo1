@@ -749,3 +749,4 @@
 - [2026-10-09] feat: refine matrix reduction step
 - [2026-10-09] feat: add intermediate state logging
 - [2026-10-09] chore: format source files and comments
+- [2026-10-09] refactor: simplify helper loop structure
