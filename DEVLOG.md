@@ -756,3 +756,4 @@
 - [2026-10-09] perf: reduce redundant array allocations
 - [2026-10-09] docs: update algorithm notes and complexity
 - [2026-10-09] feat: refine matrix reduction step
+- [2026-10-09] feat: add intermediate state logging
