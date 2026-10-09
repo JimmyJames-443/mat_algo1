@@ -742,3 +742,4 @@
 - [2026-10-09] test: add boundary input verification
 - [2026-10-09] refactor: extract validation logic into function
 - [2026-10-09] fix: resolve sign handling on negative entries
+- [2026-10-09] fix: resolve sign handling on negative entries
