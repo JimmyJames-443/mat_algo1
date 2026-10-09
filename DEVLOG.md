@@ -747,3 +747,4 @@
 - [2026-10-09] chore: clean up temporary test cases
 - [2026-10-09] fix: handle edge case in index bounds
 - [2026-10-09] feat: refine matrix reduction step
+- [2026-10-09] feat: add intermediate state logging
