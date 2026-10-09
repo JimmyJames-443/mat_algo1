@@ -762,3 +762,4 @@
 - [2026-10-09] fix: handle edge case in index bounds
 - [2026-10-09] perf: reduce redundant array allocations
 - [2026-10-09] chore: clean up temporary test cases
+- [2026-10-09] perf: optimize inner iteration pass
