@@ -744,3 +744,4 @@
 - [2026-10-09] fix: resolve sign handling on negative entries
 - [2026-10-09] fix: resolve sign handling on negative entries
 - [2026-10-09] fix: handle edge case in index bounds
+- [2026-10-09] chore: clean up temporary test cases
