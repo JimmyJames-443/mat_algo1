@@ -769,3 +769,4 @@
 - [2026-10-12] perf: optimize inner iteration pass
 - [2026-10-12] feat: refine matrix reduction step
 - [2026-10-12] docs: update algorithm notes and complexity
+- [2026-10-12] chore: format source files and comments
