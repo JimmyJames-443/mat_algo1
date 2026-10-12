@@ -770,3 +770,4 @@
 - [2026-10-12] feat: refine matrix reduction step
 - [2026-10-12] docs: update algorithm notes and complexity
 - [2026-10-12] chore: format source files and comments
+- [2026-10-12] test: cover degenerate input dimensions
