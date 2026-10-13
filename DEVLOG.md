@@ -772,3 +772,4 @@
 - [2026-10-12] chore: format source files and comments
 - [2026-10-12] test: cover degenerate input dimensions
 - [2026-10-13] test: add boundary input verification
+- [2026-10-13] docs: update algorithm notes and complexity
