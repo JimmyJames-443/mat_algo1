@@ -773,3 +773,4 @@
 - [2026-10-12] test: cover degenerate input dimensions
 - [2026-10-13] test: add boundary input verification
 - [2026-10-13] docs: update algorithm notes and complexity
+- [2026-10-13] feat: add intermediate state logging
