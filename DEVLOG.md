@@ -776,3 +776,4 @@
 - [2026-10-13] feat: add intermediate state logging
 - [2026-10-13] fix: handle edge case in index bounds
 - [2026-10-15] feat: add intermediate state logging
+- [2026-10-16] docs: clarify base case conditions
