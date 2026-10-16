@@ -779,3 +779,4 @@
 - [2026-10-16] docs: clarify base case conditions
 - [2026-10-16] perf: reduce redundant array allocations
 - [2026-10-16] perf: reduce redundant array allocations
+- [2026-10-16] docs: clarify base case conditions
