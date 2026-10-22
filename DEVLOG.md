@@ -783,3 +783,4 @@
 - [2026-10-22] perf: reduce redundant array allocations
 - [2026-10-22] fix: correct off-by-one offset calculation
 - [2026-10-22] refactor: extract validation logic into function
+- [2026-10-22] perf: reduce redundant array allocations
